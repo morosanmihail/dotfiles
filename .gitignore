@@ -1,0 +1,12 @@
+# Backups and editor leftovers
+*.backup.*
+*.bak
+*~
+*.swp
+
+# DankMaterialShell runtime state (regenerated, or installed from plugins.lock.json)
+niri/.config/dms/.changelog-*
+niri/.config/dms/.firstlaunch
+niri/.config/dms/plugins/
+# DMS-generated theme files
+**/.config/kitty/dank-*.conf
