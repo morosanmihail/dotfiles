@@ -1,0 +1,37 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "dankActions": {
+      "repo": "https://github.com/AvengeMedia/dms-plugins",
+      "path": "DankActions",
+      "commit": "6ce8fb82a0df080cc927eef9140e2711b64ef6ea"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/AvengeMedia/dms-plugins",
+      "path": "DankKDEConnect",
+      "commit": "6ce8fb82a0df080cc927eef9140e2711b64ef6ea"
+    },
+    "dcalUpcoming": {
+      "repo": "https://github.com/leoamaro01/dms-dcal",
+      "commit": "8a140c03231a06cbf2cc3754312477c4e9aaadaa"
+    },
+    "fingerprint": {
+      "repo": "https://github.com/GlennMm/dms-fingerprint",
+      "commit": "97017ab9fe5ebb201876534e1bbf3e3ced92152a"
+    },
+    "pangolinWidget": {
+      "repo": "https://github.com/RiceaRaul/DMS-PangolinPlugin",
+      "commit": "e8c24c549be755ff4f21d00d91ece7734d4d0928"
+    },
+    "pokeDash": {
+      "repo": "https://github.com/samgrande/PokeDash",
+      "path": "pokedash",
+      "commit": "aaf4cd5a5070a8f96af0eb18e241f9014897d113"
+    },
+    "quickCapture": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "quickCapture",
+      "commit": "ebe4e00c0fea24a57082cf0acaf28aa9b915d6b4"
+    }
+  }
+}

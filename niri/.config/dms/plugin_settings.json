@@ -1,0 +1,22 @@
+{
+  "dcalUpcoming": {
+    "enabled": true,
+    "lookAheadDays": 7,
+    "refreshInterval": 120
+  },
+  "dankActions": {
+    "enabled": true
+  },
+  "quickCapture": {
+    "enabled": true
+  },
+  "pangolinWidget": {
+    "enabled": true
+  },
+  "fingerprint": {
+    "enabled": true
+  },
+  "protonVPN": {
+    "enabled": false
+  }
+}
