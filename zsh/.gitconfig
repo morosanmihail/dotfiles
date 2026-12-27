@@ -7,3 +7,5 @@
 	postBuffer = 524288000
 [init]
 	defaultBranch = main
+[push]
+	autoSetupRemote = true
