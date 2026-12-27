@@ -80,5 +80,14 @@ source <(fzf --zsh)
 alias ls='eza'
 alias cat='bat'
 alias gg='lazygit'
+alias obsidian='ln -sf /run/user/$(id -u)/.flatpak/md.obsidian.Obsidian/xdg-run/.obsidian-cli.sock /run/user/$(id -u)/.obsidian-cli.sock 2>/dev/null; command obsidian'
+alias cargo='nice -n 19 cargo'
 
 eval "$(starship init zsh)"
+export PATH="$HOME/.npm-global/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/mihail/.lmstudio/bin"
+# End of LM Studio CLI section
+
+eval "$(direnv hook zsh)"

@@ -1,0 +1,8 @@
+# Packages stowed on every machine (one per line).
+zsh
+tmux
+nvim
+kitty
+# ghostty: ~/.config/ghostty/config is a real file that differs from the repo
+# (theme = noctalia vs Nord). Resolve it, then uncomment (or `just adopt ghostty`).
+# ghostty

@@ -1,0 +1,5 @@
+# Packages stowed only on the host named "archlinux" (this PC, KDE).
+# Put desktop-specific packages here, e.g. a future `kde` package.
+# If the laptop has the same hostname, rename one of them with
+#   hostnamectl set-hostname <name>
+# or set DOTFILES_HOST=<name> in your environment.

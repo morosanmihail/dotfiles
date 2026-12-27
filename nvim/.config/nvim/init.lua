@@ -13,6 +13,9 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 vim.o.autocomplete = true
+-- Feed LSP (omnifunc) results into native autocomplete, ahead of buffer words
+vim.opt.complete:prepend("o")
+vim.o.completeopt = "menuone,noselect,popup"
 vim.o.number = true
 vim.o.relativenumber = true
 vim.o.clipboard = "unnamedplus"
@@ -33,6 +36,8 @@ vim.api.nvim_create_autocmd("BufEnter", {
     end
   end,
 })
+
+vim.diagnostic.config({ virtual_text = true })
 
 vim.lsp.enable("lua_ls")
 
