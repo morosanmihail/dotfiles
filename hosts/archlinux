@@ -3,3 +3,4 @@
 # If the laptop has the same hostname, rename one of them with
 #   hostnamectl set-hostname <name>
 # or set DOTFILES_HOST=<name> in your environment.
+kitty-archlinux
